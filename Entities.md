@@ -25,6 +25,19 @@ Entity object is described with the following fields
          System name can have no whitespaces and usually is set in camel-case
     </td>
   </tr>
+  <tr>
+     <td>Name</td>
+     <td>String</td>
+     <td>Name of the entity is a human-readable logical (business) name .
+         Name can include several words and is used in information model and business analysis
+    </td>
+  </tr>
+  <tr>
+     <td>Description</td>
+     <td>String</td>
+     <td>Short text describing entity from business point of view
+    </td>
+  </tr>
 
 </tbody>
 </table>
