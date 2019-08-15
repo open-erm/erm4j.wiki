@@ -5,12 +5,17 @@ Enumerations are used as a one of data types of entity attributes.
 Enumerations differ from entities by following reasons
 * They have static (or pseudo-static) list of values
 * They don't have many different values (usually from 2-3 to 10-15 different values)
-* Their values can be hardcoded and used in algorithms (i.e. write code like `client.gender = Gender.Male`), while using entity record references (i.e. code like `client_id = 2`) is a bad idea
+* Their values can be hardcoded and used in algorithms (i.e. write code like `client.gender = Gender.Male`), while using entity record references (i.e. code like `client.product_id = 2`) is a bad idea
 
 Good examples of enumerations are
 * Gender (male \ female)
 * Monthes of the year (Jab,Feb,March etc.)
 * Programming languages (Java, C, PHP etc.)
+
+Bad examples of enumerations are
+* Products (because list of products can be changed very often)
+* Car models (same reason, we see that every year new car models appear and it would be hard to support code directly referencing certain car model)
+
 
 ## Enumeration storage
 There are 2 types of enumerations from the storage point of view  
