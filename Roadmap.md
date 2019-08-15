@@ -9,7 +9,10 @@ Main concepts defining entities are described [here](/skadnikov/erm4j/wiki/Entit
 ### Enumerations
 Implement support for enumerations, using enumerations as types for entity attributes and mapping between enumerations and entities. 
 
-Main concepts defining enumerations are described [here](/skadnikov/erm4j/wiki/Enumerations)
+Main concepts defining enumerations are described [here](/skadnikov/erm4j/wiki/Enumerations).
+
+List of tasks
+* [Enumerations model and storage #2](https://github.com/skadnikov/erm4j/issues/2)
 
 ### Packages
 ### Modules
