@@ -15,6 +15,7 @@ Entity object is described with the following fields
 
 ## Attributes
 Each entity can have a number of attributes. Attributes define entity properties that are mapped to DB table column
+
 | Field | Type | Description | Example |
 | ----- | ---- | ----------- | ------- |
 | UID   |String| Unique identifier of attribute throughout all models | `abcd-1234-efgh-5678` |
