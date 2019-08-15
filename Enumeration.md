@@ -1,5 +1,6 @@
 # Enumerations
-Enumeration is a special data type describing some limited collection of items that is static or pseudo-static (changing very rare)
+Enumeration is a special data type describing some limited collection of items that is static or pseudo-static (changing very rare).
+Enumerations are used as a one of data types of entity attributes.
 
 Enumerations differ from entities by following reasons
 * They have static (or pseudo-static) list of values
@@ -13,5 +14,14 @@ Good examples of enumerations are
 
 There are 2 types of enumerations from the storage point of view  
 * Enumerations that are not stored in a separate table
-  In this case
+  In this case enumeration value is stored directly in a table column. In that case table column has a type of enumeration value (for example, String). 
+  Pseudo code
+  `
+      create table SBT_CLIENT
+      (
+         ID int,
+         NAME varchar(255),
+         GENDER char(1)
+      )
+  `
 * Enumerations that are stored in a special tables, that are referenced 
