@@ -19,6 +19,6 @@ Each entity can have a number of attributes. Attributes define entity properties
 | Field | Type | Description | Example |
 | ----- | ---- | ----------- | ------- |
 | UID   |String| Unique identifier of attribute throughout all models | `abcd-1234-efgh-5678` |
-| System name   |String| System name of the attribute is a brief name used to address attribute in code \ used for code generation. System name can have no whitespaces and usually is set in camel-case. | `ProductItem` |
-| Name   |String| Name of the attribute is a human-readable logical (business) name . Name can include several words and is used in information model and business analysis | `Product item` |
-| Description   |String| Short text describing attribute from business point of view | `Product item (or SKU) referencing SKU` |
+| System name   |String| System name of the attribute is a brief name used to address attribute in code \ used for code generation. System name can have no whitespaces and usually is set in camel-case. | `ItemPrice` |
+| Name   |String| Name of the attribute is a human-readable logical (business) name . Name can include several words and is used in information model and business analysis | `Item price` |
+| Description   |String| Short text describing attribute from business point of view | `Price of the item in US dollars` |
